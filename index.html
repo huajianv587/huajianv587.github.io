@@ -1,303 +1,192 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f2f2f2">
-    <meta name="description" content="Huajian Jiang is an AI engineer and agent systems developer working across retrieval, applied AI, model evaluation, and research.">
-    <meta property="og:title" content="Huajian (Johnny) Jiang | AI Engineer &amp; Agent Systems Developer">
-    <meta property="og:description" content="Selected AI systems, research, and projects by Huajian Jiang.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://huajianv587.github.io/">
-    <meta property="og:site_name" content="Huajian Jiang">
-    <meta name="twitter:card" content="summary">
-    <link rel="canonical" href="https://huajianv587.github.io/">
-    <title>Huajian (Johnny) Jiang | AI Engineer &amp; Agent Systems Developer</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=20261030-1">
-    <script src="script.js?v=20261030-1" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huajian Jiang — Building production AI agent systems</title>
+<meta name="description" content="Huajian Jiang builds production AI agent systems: multimodal RAG, evaluation, and evidence-grounded AI. NTU Master of Computing in Applied AI.">
+<link rel="canonical" href="https://huajian.me/">
+<meta property="og:title" content="Huajian Jiang — Building production AI agent systems">
+<meta property="og:description" content="Multimodal RAG · Agent systems · Evaluation · Evidence-grounded AI">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huajian.me/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=20261222-1">
+<script src="script.js?v=20261222-1" defer></script>
 </head>
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<body data-lang="en">
+<header class="nav">
+  <a class="brand" href="#top">Huajian Jiang</a>
+  <nav aria-label="Primary">
+    <a href="#about"><span class="en">About</span><span class="zh">关于</span></a>
+    <a href="#work"><span class="en">Work</span><span class="zh">工作</span></a>
+    <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="lang-en" class="active" type="button">EN</button><span>/</span><button id="lang-zh" type="button">中文</button>
+  </div>
+</header>
 
-    <main class="site-shell" id="main">
-        <section class="profile-card" id="top" aria-labelledby="profile-name">
-            <div class="profile-grid">
-                <img class="profile-photo" src="assets/profile-photo.jpg" alt="Portrait of Huajian Jiang" width="667" height="1000" fetchpriority="high">
-                <div class="profile-info">
-                    <h1 id="profile-name">Huajian <span>(Johnny)</span> Jiang</h1>
-                    <p class="profile-role">AI Engineer | Agent Systems Developer</p>
-                    <p class="profile-affiliation">Master of Computing (Applied Artificial Intelligence)<br>Nanyang Technological University, Singapore · <span class="availability">Open to work in Singapore · Available immediately</span></p>
-                    <p class="profile-email">Email: <a href="mailto:jianghuajian99@gmail.com" aria-label="Email Huajian Jiang">jianghuajian99@gmail.com</a></p>
-                    <div class="profile-links" aria-label="Professional links">
-                        <a href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">LinkedIn</a>
-                        <a href="https://github.com/huajianv587" target="_blank" rel="noreferrer">GitHub</a>
-                    </div>
-                </div>
-            </div>
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Singapore · Applied AI</p>
+    <h1><span class="en">Building production<br>AI agent systems.</span><span class="zh">构建可落地的<br>AI Agent 系统。</span></h1>
+    <p class="lede en">I am Huajian Jiang. I build retrieval, agent, and evaluation systems that hold up in real workflows — where evidence, latency, and failure modes matter as much as the model.</p>
+    <p class="lede zh">我是姜华健。我构建能在真实业务流程中站得住的检索、Agent 与评测系统——在那里，证据、延迟与失败模式和模型本身同样重要。</p>
+    <p class="hero-links">
+      <a class="btn" href="#work"><span class="en">Selected work</span><span class="zh">代表工作</span></a>
+      <a class="btn ghost" href="mailto:jianghuajian99@gmail.com"><span class="en">Contact</span><span class="zh">联系我</span></a>
+    </p>
+  </div>
+  <figure class="portrait"><img src="assets/profile-photo.jpg" alt="Portrait of Huajian Jiang" width="667" height="1000"></figure>
+</section>
 
-            <h2 class="bio-heading">Short Bio</h2>
-            <p class="bio-copy">I build applied AI systems that connect retrieval, tool use, and evaluation with real operational workflows. My recent work spans multimodal healthcare RAG, stateful agent workflows, model evaluation, and on-device AI prototypes.</p>
-            <p class="bio-copy">Before moving into AI engineering, I spent nearly five years in data analytics and cross-border supply chain operations. That background shaped how I work: I start from business requirements and data constraints, then build systems that are measurable, maintainable, and clear to the teams that use them.</p>
-            <div class="tech-stack" aria-labelledby="tech-stack-title">
-                <h3 id="tech-stack-title">Core Tech Stack</h3>
-                <ul class="tech-stack-list">
-                    <li><span>Programming &amp; Engineering</span> Python · SQL · PyTorch · FastAPI · Docker · Git · AWS (SageMaker) · Backend Development</li>
-                    <li><span>LLM Training &amp; Applied Systems</span> Qwen full-parameter fine-tuning · PEFT (QLoRA, DoRA, PiSSA) · Advanced and multimodal RAG · LangGraph multi-agent orchestration and tool use · LLM/RAG/agent evaluation harnesses</li>
-                    <li><span>Machine Learning, Evaluation &amp; Multimodal AI</span> Classical ML · Deep learning · Reinforcement learning · Feature engineering · Hyperparameter optimization · Statistical modeling · A/B testing · Computer vision &amp; edge deployment · Natural Language Processing (NLP) · Speech-to-Text (STT)</li>
-                </ul>
-            </div>
-        </section>
+<section class="stats" aria-label="Highlights">
+  <div><strong>3,000+</strong><span class="en">patient records in a multimodal clinical RAG system</span><span class="zh">多模态临床 RAG 系统覆盖的患者记录</span></div>
+  <div><strong>IJDAR</strong><span class="en">sole-author paper accepted, in production (Springer)</span><span class="zh">独立作者论文已被接收，出版中（Springer）</span></div>
+  <div><strong>4</strong><span class="en">Kaggle medals — 1 silver, 3 bronze, top 4.8–9.2%</span><span class="zh">Kaggle 奖牌——1 银 3 铜，前 4.8–9.2%</span></div>
+  <div><strong>NTU</strong><span class="en">Master of Computing in Applied AI, coursework complete</span><span class="zh">南洋理工大学应用人工智能硕士，课程已完成</span></div>
+</section>
 
-        <section class="content-section" id="experience" aria-labelledby="experience-title">
-            <h2 id="experience-title">Experience</h2>
-            <div class="timeline-list">
-                <article class="timeline-entry">
-                    <div class="timeline-aside">
-                        <p class="timeline-date">Mar 2026 – Sep 2026</p>
-                        <a class="company-logo-link" href="https://www.ntu.edu.sg/innovates/news-events/news/detail/transforming-student-ideas-into-promising-ventures" target="_blank" rel="noreferrer" aria-label="Transnote Pte. Ltd. profile on NTU">
-                            <img class="company-logo company-logo-transnote" src="assets/transnote-logo.svg" alt="Transnote AI wordmark" width="132" height="40" loading="lazy">
-                        </a>
-                    </div>
-                    <div class="timeline-main">
-                        <div class="timeline-heading-row">
-                            <h3>AI Engineer Intern <span>/ Transnote Pte. Ltd.</span></h3>
-                            <p class="timeline-location">Singapore</p>
-                        </div>
-                        <ul class="timeline-bullets">
-                            <li>Fine-tuned large language models with supervised fine-tuning, multi-turn dialogue alignment, and department-specific prompt architectures for a healthcare-focused AI project; iterated weekly with new data testing and targeted training.</li>
-                            <li>Built a hybrid dense-and-keyword retrieval pipeline with reranking over 3,000+ healthcare documents, medical images, and interaction logs; debugged retrieval failures and reached sub-second response times in internal testing.</li>
-                            <li>Built a stateful pre-consultation triage workflow with dynamic tool calling, multi-turn memory, speech-to-text transcription, confidence scoring, and human handoff; resolved 15+ intent-routing edge cases, reduced customer-service takeover time by 30%, and established an evaluation harness for cross-model and department-specific prompt benchmarking. Validated new models and retrieval methods through staged rollouts and online A/B testing, improving triage accuracy by 12% in internal evaluation.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="timeline-entry">
-                    <div class="timeline-aside">
-                        <p class="timeline-date">Nov 2021 – Apr 2025</p>
-                        <a class="company-logo-link" href="https://www.huafeng.com/" target="_blank" rel="noreferrer" aria-label="Huafon Group official website">
-                            <img class="company-logo company-logo-huafon" src="assets/huafeng-logo-en.png" alt="Huafon English wordmark" width="132" height="52" loading="lazy">
-                        </a>
-                    </div>
-                    <div class="timeline-main">
-                        <div class="timeline-heading-row">
-                            <h3>Supply Chain Specialist <span>/ Huafon Group Co., Ltd.</span></h3>
-                            <p class="timeline-location">Wenzhou, China</p>
-                        </div>
-                        <ul class="timeline-bullets">
-                            <li>Orchestrated end-to-end procurement and cross-border logistics (SGD 3.8M+ annually) across 89 suppliers in two countries for the Indonesia Huaqing Aluminium project by aligning Incoterms, production lead times, and freight-forwarding schedules, sustaining a 99% on-time delivery rate across two major industrial projects.</li>
-                            <li>Renegotiated supplier contracts and commercial terms by applying should-cost modeling, volume bundling, and tiered pricing strategies, reducing average procurement costs by 11% and delivering SGD 390K in annual cost savings.</li>
-                            <li>Executed end-to-end import/export customs declarations and freight operations for the full cross-border shipment portfolio by managing HS tariff classification, letters of credit (L/C), and shipping documentation (B/L, C/O), achieving a 100% regulatory audit pass rate and compressing port dwell time to within one business day.</li>
-                            <li>Automated demand forecasting and inventory planning workflows by integrating LLMs and prompt engineering with historical consumption analytics, improving procurement planning accuracy by 35% and boosting inventory turnover efficiency by 20%.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="timeline-entry">
-                    <div class="timeline-aside">
-                        <p class="timeline-date">May 2020 – Oct 2021</p>
-                        <a class="company-logo-link" href="https://www.newlandmachine.com/" target="_blank" rel="noreferrer" aria-label="Wenzhou Niulanda Machinery Technology official website">
-                            <img class="company-logo" src="assets/niulanda-logo.webp" alt="Wenzhou Niulanda Machinery Technology logo" width="132" height="40" loading="lazy">
-                        </a>
-                    </div>
-                    <div class="timeline-main">
-                        <div class="timeline-heading-row">
-                            <h3>Data Analyst <span>/ Wenzhou Niulanda Machinery Technology Co., Ltd.</span></h3>
-                            <p class="timeline-location">Wenzhou, China</p>
-                        </div>
-                        <ul class="timeline-bullets">
-                            <li>Built relational data structures for 1,000+ cross-border trade records using advanced SQL schema design and automated cleansing rules, creating a data foundation with 95%+ accuracy for downstream analytics.</li>
-                            <li>Optimized customer-retention workflows across 40+ client accounts through behavioral cohort analysis and A/B testing, identifying engagement patterns that drove a 50%+ increase in repeat business.</li>
-                            <li>Automated 10+ interactive BI dashboards and executive reporting workflows for three senior managers through end-to-end ETL pipelines, eliminating recurring manual data collation and saving four hours of operational work per week.</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
-        </section>
+<section id="about" class="section">
+  <p class="eyebrow">01 — About</p>
+  <h2><span class="en">From operations to applied AI.</span><span class="zh">从运营一线，到应用 AI。</span></h2>
+  <div class="cols">
+    <div>
+      <p class="en">My path into AI engineering runs through five years of data analytics and cross-border supply-chain operations in China. That background is not a detour; it is the reason I build the way I do. I start from the workflow, the data constraints, and the cost of being wrong — then choose the model.</p>
+      <p class="zh">我进入 AI 工程的路径，穿过在中国五年的数据分析与跨境供应链运营。这段经历不是绕路，而是我做事方式的来源：先看业务流程、数据约束与出错的代价，再选模型。</p>
+      <p class="en">At Transnote in Singapore I built a multimodal RAG clinical agent over more than 3,000 patient records. As a researcher I built ESG-DocQA, a human-reviewed benchmark for evidence-grounded retrieval over long corporate disclosures, accepted by the <em>International Journal on Document Analysis and Recognition</em> (IJDAR).</p>
+      <p class="zh">在新加坡 Transnote，我构建了覆盖 3,000 多份患者记录的多模态 RAG 临床 Agent。作为研究者，我构建了 ESG-DocQA——一个面向长篇企业披露文件、经人工审核的证据型检索基准，已被《International Journal on Document Analysis and Recognition》(IJDAR) 接收。</p>
+    </div>
+    <div>
+      <h3><span class="en">How I work</span><span class="zh">我的工作原则</span></h3>
+      <ul class="principles">
+        <li><strong class="en">Evidence before fluency.</strong><strong class="zh">证据先于流畅。</strong> <span class="en">Answers should cite their sources, and abstain when retrieval is weak.</span><span class="zh">回答应给出处，检索弱时应拒答。</span></li>
+        <li><strong class="en">Evaluation is the product.</strong><strong class="zh">评测即产品。</strong> <span class="en">Separate retrieval failure from generation failure; measure before shipping.</span><span class="zh">区分检索失败与生成失败；先度量，再上线。</span></li>
+        <li><strong class="en">Systems, not demos.</strong><strong class="zh">做系统，不做演示。</strong> <span class="en">State, tool use, handoff, latency, and audit trails are first-class design concerns.</span><span class="zh">状态、工具调用、人工接管、延迟与审计轨迹都是一等设计问题。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-        <section class="content-section" id="work" aria-labelledby="work-title">
-            <div class="section-heading">
-                <div>
-                    <p class="section-kicker">Built systems</p>
-                    <h2 id="work-title">Selected Project</h2>
-                </div>
-                <a class="section-link" href="https://github.com/huajianv587" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">&#8594;</span></a>
-            </div>
+<section id="work" class="section">
+  <p class="eyebrow">02 — Work</p>
+  <h2><span class="en">Selected work</span><span class="zh">代表工作</span></h2>
 
-            <div class="project-list">
-                <article class="project-entry project-featured project-spotlight">
-                    <figure class="project-thumb project-thumb-stack">
-                        <a class="project-visual-link" href="assets/symface-architecture-horizontal.png" aria-label="Enlarge SymFace system architecture">
-                            <img class="project-illustration" src="assets/symface-architecture-horizontal.png" alt="SymFace horizontal system architecture showing the SwiftUI app, core services, Apple platform capabilities, cloud services, local persistence, and Apple Watch sync" width="1672" height="941" loading="lazy">
-                        </a>
-                        <a class="project-visual-link" href="assets/symface-pinnacle-team.jpg" aria-label="Enlarge SymFace NTU Pinnacle finalist team photo">
-                            <img class="project-illustration" src="assets/symface-pinnacle-team.jpg" alt="SymFace team holding NTU Pinnacle finalist certificates" width="2268" height="3199" loading="lazy">
-                        </a>
-                    </figure>
-                    <div class="project-copy">
-                        <div class="project-meta-row">
-                            <p class="project-meta">Flagship project <span>NTU Pinnacle finalist</span></p>
-                            <a class="project-meta-link" href="https://github.com/huajianv587/symface-ar-wellness-ai" target="_blank" rel="noreferrer" aria-label="View the public SymFace code subset on GitHub">GitHub <span aria-hidden="true">&#8594;</span></a>
-                        </div>
-                        <h3>SymFace: AR &amp; Wellness AI App</h3>
-                        <p>Built an iOS/watchOS wellness prototype combining ARKit TrueDepth facial-mesh tracking, HealthKit context, local persistence, AI service routing, and Apple Watch synchronization. Implemented scan-to-report workflows, facial-point annotation, structured plan generation, and repeatable facial-training metrics using SwiftUI, SceneKit, Apple Foundation Models, and external AI APIs.</p>
-                        <p class="project-proof">Hybrid on-device and cloud workflow · AR-based measurement · AI service routing</p>
-                        <ul class="project-bullets">
-                            <li>Built a scan-to-report workflow with SwiftUI, ARKit TrueDepth, and SceneKit to capture facial-mesh data, map facial points onto scan views, and render interactive annotations.</li>
-                            <li>Integrated HealthKit context, local JSON/image persistence, EventKit notifications, WatchConnectivity snapshots, Apple Foundation Models, and external AI APIs to support connected care and follow-up facial-training workflows.</li>
-                            <li>Implemented structured plan generation and facial-training metrics with exercise-library validation, threshold-based repetition counting, and trend-based gating for repeatable self-observation sessions.</li>
-                        </ul>
-                        <p class="project-note">A wellness and self-observation prototype, not a clinically validated product; a curated public code subset is available on GitHub.</p>
-                        <p class="project-stack">SwiftUI · ARKit · HealthKit · Apple Foundation Models</p>
-                    </div>
-                </article>
+  <article class="case">
+    <div class="case-meta"><span>2026</span><span>Transnote · Singapore</span><span class="en">AI Engineer Intern</span><span class="zh">AI 工程师实习生</span></div>
+    <div>
+      <h3><span class="en">Multimodal clinical RAG agent</span><span class="zh">多模态临床 RAG Agent</span></h3>
+      <p class="en">A pre-consultation triage and reporting system over 3,000+ patient records spanning text, medical images, and interaction logs. Hybrid dense-and-keyword retrieval with reranking, source-cited generation, stateful multi-turn memory, dynamic tool calling, speech-to-text, confidence scoring, and human handoff when the system should not answer alone.</p>
+      <p class="zh">一个覆盖 3,000 多份患者记录的预问诊分诊与报告系统，数据横跨文本、医学影像与交互日志。混合稠密与关键词检索加再排序、带出处的生成、有状态多轮记忆、动态工具调用、语音转文字、置信度评分，以及系统不应独自回答时的人工接管。</p>
+      <ul class="metrics">
+        <li><strong>&lt;1s</strong> <span class="en">response time in internal testing</span><span class="zh">内部测试响应时间</span></li>
+        <li><strong>−30%</strong> <span class="en">customer-service takeover time</span><span class="zh">客服接管时间</span></li>
+        <li><strong>+12%</strong> <span class="en">triage accuracy in internal evaluation</span><span class="zh">内部评测分诊准确率</span></li>
+        <li><strong>15+</strong> <span class="en">intent-routing edge cases resolved</span><span class="zh">已解决的意图路由边界情况</span></li>
+      </ul>
+      <p class="en">I also built the evaluation harness behind those numbers — cross-model and department-specific prompt benchmarking, staged rollouts, and online A/B testing — and fine-tuned models with supervised fine-tuning, multi-turn dialogue alignment, and department-specific prompt architectures, iterated weekly against new data.</p>
+      <p class="zh">这些数字背后的评测体系也是我建的：跨模型与分科室的提示词基准、分阶段上线与在线 A/B 测试；同时以监督微调、多轮对话对齐与分科室提示架构微调模型，每周用新数据迭代。</p>
+      <p class="stack">Python · PyTorch · Hugging Face · LangGraph · FastAPI · Docker · AWS SageMaker · QLoRA</p>
+    </div>
+  </article>
 
-            </div>
-        </section>
+  <article class="case">
+    <div class="case-meta"><span>2026</span><span>NTU Pinnacle Finalist</span></div>
+    <div>
+      <h3>SymFace — <span class="en">AR &amp; wellness AI</span><span class="zh">AR 与健康 AI</span></h3>
+      <p class="en">An iOS/watchOS prototype combining ARKit TrueDepth facial-mesh tracking (100+ facial points at 30 Hz), HealthKit context, local persistence, AI service routing, and Apple Watch synchronisation. Scan-to-report workflows, facial-point annotation, structured plan generation, and repeatable facial-training metrics — a wellness and self-observation prototype, not a clinically validated product.</p>
+      <p class="zh">一个 iOS/watchOS 原型，结合 ARKit TrueDepth 面部网格追踪（100 多个面部点、30 Hz）、HealthKit 上下文、本地持久化、AI 服务路由与 Apple Watch 同步。包含扫描到报告流程、面部点标注、结构化计划生成与可重复的面部训练指标——这是健康与自我观察原型，并非临床验证产品。</p>
+      <p class="stack">SwiftUI · ARKit · SceneKit · HealthKit · Apple Foundation Models · <a href="https://github.com/huajianv587/symface-ar-wellness-ai" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+    </div>
+  </article>
 
-        <section class="content-section" id="research" aria-labelledby="research-title">
-            <div class="section-heading">
-                <div>
-                    <p class="section-kicker">Selected research</p>
-                    <h2 id="research-title">Algorithm Research</h2>
-                </div>
-            </div>
-            <div class="project-list">
-                <article class="project-entry">
-                    <figure class="project-thumb research-thumb">
-                        <img class="research-illustration" src="assets/esg-docqa-retrieval-pipeline.png" alt="ESG-DocQA retrieval workflow showing data sources, question-only queries, sparse, dense, and multimodal retrieval, gold-page ranking, retrieval metrics, and downstream analysis." width="1086" height="1448" loading="lazy" decoding="async" tabindex="0" role="button" aria-label="Enlarge ESG-DocQA retrieval pipeline illustration">
-                    </figure>
-                    <div class="project-copy">
-                        <div class="project-meta-row">
-                            <p class="project-meta">First &amp; Corresponding Author <span>Mar–Aug 2026</span></p>
-                            <a class="project-meta-link" href="https://doi.org/10.5281/zenodo.22240915" target="_blank" rel="noreferrer" aria-label="Open the ESG-DocQA Zenodo DOI">Zenodo DOI <span aria-hidden="true">&#8594;</span></a>
-                        </div>
-                        <h3>ESG-DocQA: A Human-Reviewed Benchmark and Controlled Retrieval Evaluation</h3>
-                        <p>A benchmark and evaluation study of long-context retrieval for complex financial disclosures, combining human review with controlled evidence comparisons.</p>
-                        <ul class="project-bullets research-bullets">
-                            <li>Built and human-reviewed ESG-DocQA, a controlled benchmark for evidence-grounded retrieval over long corporate sustainability reports.</li>
-                            <li>Compared sparse, dense, and hybrid retrieval under question-only access and released the dataset, code, and evaluation artifacts on Zenodo (DOI: 10.5281/zenodo.22240915).</li>
-                        </ul>
-                        <p class="project-stack">Long-Context RAG · Hybrid Retrieval · Financial NLP · Benchmark Construction</p>
-                        <p class="publication-status">Accepted for publication in IJDAR (Springer; SCIE-indexed).</p>
-                    </div>
-                </article>
+  <article class="case">
+    <div class="case-meta"><span>2025–2026</span><span class="en">Independent systems</span><span class="zh">独立系统</span></div>
+    <div>
+      <h3><span class="en">ESG Alpha Engine &amp; RL quant agent</span><span class="zh">ESG Alpha Engine 与强化学习量化 Agent</span></h3>
+      <p class="en">ESG Alpha Engine is a four-agent LangGraph system over corporate disclosures: LlamaIndex ingestion, Qdrant hybrid retrieval (BM25 + dense, reciprocal-rank fusion), a QLoRA fine-tuned Qwen3-8B, and FastAPI deployment. The companion RL quant agent trains a Soft Actor-Critic policy with ESG signals under CVaR-95 risk control, evaluated by backtesting (Sharpe 2.66, Sortino 4.98 in backtest) and Alpaca paper trading. Backtest results are not live-trading performance.</p>
+      <p class="zh">ESG Alpha Engine 是一个面向企业披露文件的四 Agent LangGraph 系统：LlamaIndex 摄取、Qdrant 混合检索（BM25 + 稠密、倒数排名融合）、QLoRA 微调的 Qwen3-8B 与 FastAPI 部署。配套的强化学习量化 Agent 以 ESG 信号训练 Soft Actor-Critic 策略，在 CVaR-95 风险控制下经回测评估（回测 Sharpe 2.66、Sortino 4.98）并做 Alpaca 模拟交易。回测结果不代表实盘表现。</p>
+      <p class="stack">LangGraph · LlamaIndex · Qdrant · QLoRA · FastAPI · SAC</p>
+    </div>
+  </article>
 
-            </div>
-        </section>
+  <article class="case">
+    <div class="case-meta"><span>2021–2025</span><span>Huafon Group · Wenzhou</span></div>
+    <div>
+      <h3><span class="en">Cross-border operations, at scale</span><span class="zh">大规模跨境运营</span></h3>
+      <p class="en">Procurement-import customs operations for cross-border trade: HS classification, letters of credit, bills of lading and certificates of origin, supplier coordination, and demand forecasting. I applied should-cost modelling and LLM-assisted consumption analytics to inventory planning, delivering SGD 390K per year in cost savings.</p>
+      <p class="zh">跨境贸易的采购进口关务运营：HS 编码归类、信用证、提单与原产地证书、供应商协调与需求预测。我将应有成本建模与 LLM 辅助的消费分析用于库存计划，每年节约成本 SGD 390K。</p>
+    </div>
+  </article>
 
-        <section class="content-section" id="certificates" aria-labelledby="certificates-title">
-            <h2 id="certificates-title">Certificates</h2>
-            <div class="project-list">
-                <article class="project-entry">
-                    <div class="project-copy">
-                        <h3>CFA Institute Sustainable Investing Certificate (CFA ESG Investing Certificate)</h3>
-                        <p>ESG investing, sustainability analysis and responsible investment practice, awarded by CFA Institute.</p>
-                    </div>
-                </article>
-                <article class="project-entry">
-                    <div class="project-copy">
-                        <h3>CFA Program — Level I (August 2027 exam window)</h3>
-                        <p>Preparing for the CFA Level I examination; Access Scholarship applicant (application submitted November 2026, decision December 2026).</p>
-                    </div>
-                </article>
-            </div>
-        </section>
+  <article class="case">
+    <div class="case-meta"><span>2020–2021</span><span>Niulanda Machinery · Wenzhou</span></div>
+    <div>
+      <h3><span class="en">Data analytics foundations</span><span class="zh">数据分析根基</span></h3>
+      <p class="en">Relational data structures for 1,000+ cross-border trade records, 10+ automated BI dashboards and executive reporting workflows, and cohort analysis with A/B testing across 40+ client accounts — work that drove a 50%+ increase in repeat business and saved four hours of reporting work per week.</p>
+      <p class="zh">为 1,000 多条跨境贸易记录建立关系型数据结构，自动化 10 多个 BI 仪表盘与高管报告流程，并对 40 多个客户账户做队列分析与 A/B 测试——推动复购增长 50% 以上，每周节省四小时报告工作。</p>
+      <p class="stack">SQL · MySQL · Power BI · ETL · A/B testing</p>
+    </div>
+  </article>
+</section>
 
-        <section class="content-section awards-section" id="awards" aria-labelledby="awards-title">
-            <h2 id="awards-title">Algorithm Awards</h2>
-            <p class="awards-summary">4× Kaggle Medalist · 1 Silver, 3 Bronze · Top 4.8–9.2% across LLM reasoning, 3D vision, reinforcement learning, and scientific machine learning.</p>
-            <div class="awards-list">
-                <article class="award-entry">
-                    <figure class="award-thumb">
-                        <a class="award-visual award-official" href="https://www.kaggle.com/competitions/ai-mathematical-olympiad-progress-prize-3" target="_blank" rel="noreferrer" aria-label="View AI Mathematical Olympiad Progress Prize 3 official competition page">
-                            <img src="assets/award-aimo3.png" alt="Official competition artwork for AI Mathematical Olympiad - Progress Prize 3" width="560" height="280" loading="lazy">
-                        </a>
-                        <a class="award-visual award-certificate-link" href="assets/award-aimo3-certificate.jpeg" aria-label="Enlarge AI Mathematical Olympiad certificate">
-                            <img class="award-certificate" src="assets/award-aimo3-certificate.jpeg" alt="Kaggle certificate for AI Mathematical Olympiad - Progress Prize 3" width="1920" height="1184" loading="lazy">
-                        </a>
-                    </figure>
-                    <div class="award-copy">
-                        <div class="project-meta-row">
-                            <p class="project-meta">Large Language Models · Mathematical Reasoning · Tool Use <span>Apr 16, 2026</span></p>
-                            <a class="project-meta-link" href="https://github.com/huajianv587/ai-mathematical-olympiad-progress-prize-3_huajian" target="_blank" rel="noreferrer" aria-label="View AI Mathematical Olympiad GitHub repository">GitHub <span aria-hidden="true">&#8594;</span></a>
-                        </div>
-                        <h3>AI Mathematical Olympiad - Progress Prize 3 <span>Bronze Medal · Rank 383 of 4,138 · Top 9.2%</span></h3>
-                        <ul class="award-bullets">
-                            <li>Built a tool-augmented mathematical reasoning system around a locally hosted <code>gpt-oss-120b</code> model, using vLLM, OpenAI Harmony message formatting, and a stateful Python/Jupyter sandbox for symbolic and numerical verification.</li>
-                            <li>Ran up to eight independently seeded reasoning attempts per problem, extracted valid integer answers, and applied inverse-entropy-weighted voting with early stopping once four valid answers agreed.</li>
-                        </ul>
-                    </div>
-                </article>
+<section id="research" class="section">
+  <p class="eyebrow">03 — Research</p>
+  <h2><span class="en">Research</span><span class="zh">研究</span></h2>
+  <article class="case">
+    <div class="case-meta"><span>IJDAR · Springer</span><span class="en">Accepted, in production</span><span class="zh">已接收，出版中</span><span class="en">Sole author</span><span class="zh">独立作者</span></div>
+    <div>
+      <h3>ESG-DocQA: <span class="en">A Human-Reviewed Benchmark and Controlled Retrieval Evaluation</span><span class="zh">人工审核基准与受控检索评测</span></h3>
+      <p class="en">Long corporate sustainability reports are where retrieval systems quietly fail: the evidence is buried across hundreds of pages, and fluent answers hide missing pages. ESG-DocQA is a human-reviewed benchmark for evidence-grounded retrieval over these disclosures, with controlled comparisons of sparse, dense, and hybrid retrieval under question-only access — separating retrieval failure from generation failure instead of reporting one blended score.</p>
+      <p class="zh">长篇企业可持续发展报告正是检索系统悄然失败的地方：证据埋在数百页之中，流畅的回答掩盖了缺失的页面。ESG-DocQA 是一个面向这类披露文件、经人工审核的证据型检索基准，在仅给问题的条件下受控比较稀疏、稠密与混合检索——把检索失败与生成失败分开，而不是报一个混合分数。</p>
+      <p class="en">Dataset, code, and evaluation artifacts are released on Zenodo.</p>
+      <p class="zh">数据集、代码与评测产物已发布于 Zenodo。</p>
+      <p class="stack"><a href="https://doi.org/10.5281/zenodo.22240915" target="_blank" rel="noreferrer">Zenodo DOI 10.5281/zenodo.22240915 ↗</a> · <span class="en">Journal DOI</span><span class="zh">期刊 DOI</span> 10.1007/s10032-026-00638-x</p>
+    </div>
+  </article>
 
-                <article class="award-entry">
-                    <figure class="award-thumb">
-                        <a class="award-visual award-official" href="https://www.kaggle.com/competitions/vesuvius-challenge-surface-detection" target="_blank" rel="noreferrer" aria-label="View Vesuvius Challenge Surface Detection official competition page">
-                            <img src="assets/award-vesuvius.jpg" alt="Official competition artwork for Vesuvius Challenge - Surface Detection" width="560" height="280" loading="lazy">
-                        </a>
-                        <a class="award-visual award-certificate-link" href="assets/award-vesuvius-certificate.jpeg" aria-label="Enlarge Vesuvius Challenge certificate">
-                            <img class="award-certificate" src="assets/award-vesuvius-certificate.jpeg" alt="Kaggle certificate for Vesuvius Challenge - Surface Detection" width="1920" height="1184" loading="lazy">
-                        </a>
-                    </figure>
-                    <div class="award-copy">
-                        <div class="project-meta-row">
-                            <p class="project-meta">Computer Vision · 3D Imaging · Volumetric Segmentation <span>Feb 28, 2026</span></p>
-                            <a class="project-meta-link" href="https://github.com/huajianv587/vesuvius-challenge-surface-detection_huajian" target="_blank" rel="noreferrer" aria-label="View Vesuvius Challenge GitHub repository">GitHub <span aria-hidden="true">&#8594;</span></a>
-                        </div>
-                        <h3>Vesuvius Challenge - Surface Detection <span>Bronze Medal · Rank 85 of 1,391 · Top 6.1%</span></h3>
-                        <ul class="award-bullets">
-                            <li>Developed a full-resolution (3d_fullres) volumetric segmentation pipeline with nnUNet and a ResEnc-M residual encoder backbone, capturing fine-grained papyrus surface layers from high-noise 3D X-ray scans.</li>
-                            <li>Implemented probability-based 3D post-processing with dual-threshold hysteresis at 0.25 and 0.8, anisotropic morphological closing, and filtering of connected components smaller than 250 voxels, converting fragmented voxel predictions into continuous, submission-ready surface masks.</li>
-                        </ul>
-                    </div>
-                </article>
+  <div class="cols awards">
+    <div>
+      <h3><span class="en">Kaggle — 4 medals</span><span class="zh">Kaggle——4 枚奖牌</span></h3>
+      <ul>
+        <li><strong>Silver</strong> · NeurIPS Ariel Data Challenge 2024 — <span class="en">rank 56 of 1,151, top 4.8%</span><span class="zh">第 56 / 1,151 名，前 4.8%</span></li>
+        <li><strong>Bronze</strong> · Vesuvius Challenge, Surface Detection — <span class="en">rank 85 of 1,391, top 6.1%</span><span class="zh">第 85 / 1,391 名，前 6.1%</span></li>
+        <li><strong>Bronze</strong> · UM Game-Playing Strength of MCTS Variants — <span class="en">rank 119 of 1,608, top 7.4%</span><span class="zh">第 119 / 1,608 名，前 7.4%</span></li>
+        <li><strong>Bronze</strong> · AI Mathematical Olympiad, Progress Prize 3 — <span class="en">rank 383 of 4,138, top 9.2%</span><span class="zh">第 383 / 4,138 名，前 9.2%</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3><span class="en">Education &amp; credentials</span><span class="zh">教育与证书</span></h3>
+      <ul>
+        <li><strong>Nanyang Technological University</strong> — <span class="en">Master of Computing in Applied AI, 2025–2026; all 12 courses complete, CGPA 3.84/5.0; formal graduation July 2027.</span><span class="zh">应用人工智能计算硕士，2025–2026；12 门课程全部完成，CGPA 3.84/5.0；2027 年 7 月正式毕业。</span></li>
+        <li><strong>Xijing University</strong> — <span class="en">BA International Business (English), 2016–2020, GPA 3.85/4.00.</span><span class="zh">国际商务（英语）学士，2016–2020，GPA 3.85/4.00。</span></li>
+        <li><strong>CFA Institute</strong> — <span class="en">ESG Investing Certificate, July 2025.</span><span class="zh">ESG 投资证书，2025 年 7 月。</span></li>
+        <li><strong>CS50</strong> — CS50x · CS50P · CS50AI · CS50SQL · CS50R.</li>
+      </ul>
+    </div>
+  </div>
 
-                <article class="award-entry">
-                    <figure class="award-thumb">
-                        <a class="award-visual award-official" href="https://www.kaggle.com/competitions/um-game-playing-strength-of-mcts-variants" target="_blank" rel="noreferrer" aria-label="View UM Game-Playing Strength of MCTS Variants official competition page">
-                            <img src="assets/award-mcts.png" alt="Official competition artwork for UM - Game-Playing Strength of MCTS Variants" width="560" height="280" loading="lazy">
-                        </a>
-                        <a class="award-visual award-certificate-link" href="assets/award-mcts-certificate.jpeg" aria-label="Enlarge UM Game-Playing Strength of MCTS Variants certificate">
-                            <img class="award-certificate" src="assets/award-mcts-certificate.jpeg" alt="Kaggle certificate for UM - Game-Playing Strength of MCTS Variants" width="1358" height="710" loading="lazy">
-                        </a>
-                    </figure>
-                    <div class="award-copy">
-                        <div class="project-meta-row">
-                            <p class="project-meta">Reinforcement Learning · Decision AI · Search Algorithms <span>Dec 3, 2024</span></p>
-                            <a class="project-meta-link" href="https://github.com/huajianv587/um-game-playing-strength-of-mcts-variants_huajian" target="_blank" rel="noreferrer" aria-label="View UM Game-Playing Strength of MCTS Variants GitHub repository">GitHub <span aria-hidden="true">&#8594;</span></a>
-                        </div>
-                        <h3>UM - Game-Playing Strength of MCTS Variants <span>Bronze Medal · Rank 119 of 1,608 · Top 7.4%</span></h3>
-                        <ul class="award-bullets">
-                            <li>Engineered high-dimensional tabular and text features from agent, game, and ruleset metadata using interaction-ratio features, one-hot encoding, text-length statistics, and TF-IDF representations to capture structural patterns across games for downstream tree models.</li>
-                            <li>Designed a leakage-aware ensemble using 5-fold StratifiedGroupKFold with GameRulesetName as the grouping key, heterogeneous GPU CatBoost and CPU LightGBM branches, and two-stage OOF blending, achieving a private leaderboard score of 0.43045.</li>
-                        </ul>
-                    </div>
-                </article>
+  <div class="skills">
+    <h3><span class="en">Capabilities</span><span class="zh">能力</span></h3>
+    <p><span class="en">Agent systems &amp; RAG</span><span class="zh">Agent 系统与 RAG</span> — LangGraph · LlamaIndex · Qdrant · hybrid retrieval · reranking · tool calling · memory · guardrails</p>
+    <p><span class="en">Models &amp; evaluation</span><span class="zh">模型与评测</span> — PyTorch · Hugging Face · QLoRA / DoRA / PiSSA · SFT · evaluation harnesses · A/B testing</p>
+    <p><span class="en">Engineering</span><span class="zh">工程</span> — Python · SQL · FastAPI · Docker · AWS SageMaker · Git</p>
+  </div>
+</section>
 
-                <article class="award-entry award-highlight">
-                    <figure class="award-thumb">
-                        <a class="award-visual award-official" href="https://www.kaggle.com/competitions/ariel-data-challenge-2024" target="_blank" rel="noreferrer" aria-label="View NeurIPS Ariel Data Challenge 2024 official competition page">
-                            <img src="assets/award-ariel.jpg" alt="Official competition artwork for NeurIPS - Ariel Data Challenge 2024" width="559" height="280" loading="lazy">
-                        </a>
-                        <a class="award-visual award-certificate-link" href="assets/award-ariel-certificate.jpeg" aria-label="Enlarge NeurIPS Ariel Data Challenge certificate">
-                            <img class="award-certificate" src="assets/award-ariel-certificate.jpeg" alt="Kaggle certificate for NeurIPS - Ariel Data Challenge 2024" width="1358" height="744" loading="lazy">
-                        </a>
-                    </figure>
-                    <div class="award-copy">
-                        <p class="project-meta">Data Science · Time Series · Sensor Signal Processing <span>Nov 1, 2024</span></p>
-                        <h3>NeurIPS - Ariel Data Challenge 2024 <span>Silver Medal · Rank 56 of 1,151 · Top 4.8%</span></h3>
-                        <ul class="award-bullets">
-                            <li>Developed a scientific machine learning regression workflow to recover exoplanet transit signals from multimodal readings from Ariel's optical instruments while mitigating noise across spectral channels.</li>
-                            <li>Optimized multi-wavelength signal recovery and predictive uncertainty estimation under the Ariel Gaussian Log Likelihood protocol, delivering an end-to-end competition submission pipeline.</li>
-                        </ul>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <footer class="site-footer" id="contact">
-            <p>Huajian Jiang · Applied AI / Research / Engineering · <span id="current-year">2026</span></p>
-            <p><a href="mailto:jianghuajian99@gmail.com" aria-label="Email Huajian Jiang">Email</a> · <a href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/huajianv587" target="_blank" rel="noreferrer">GitHub</a></p>
-        </footer>
-    </main>
+<section id="contact" class="section contact">
+  <p class="eyebrow">04 — Contact</p>
+  <h2><span class="en">Let’s talk about systems<br>that have to work.</span><span class="zh">聊聊那些<br>必须真正跑起来的系统。</span></h2>
+  <p class="contact-links">
+    <a href="mailto:jianghuajian99@gmail.com">jianghuajian99@gmail.com</a>
+    <a href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    <a href="https://github.com/huajianv587" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </p>
+</section>
+</main>
+<footer><span>Huajian Jiang · Singapore</span><span>huajian.me</span></footer>
 </body>
 </html>
