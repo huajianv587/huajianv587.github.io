@@ -11,182 +11,487 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://huajian.me/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261222-1">
-<script src="script.js?v=20261222-1" defer></script>
+<script>document.documentElement.classList.add('js-enabled');</script>
+<link rel="stylesheet" href="styles.css?v=20261227-1">
+<script src="script.js?v=20261227-1" defer></script>
 </head>
 <body data-lang="en">
-<header class="nav">
-  <a class="brand" href="#top">Huajian Jiang</a>
-  <nav aria-label="Primary">
-    <a href="#about"><span class="en">About</span><span class="zh">关于</span></a>
-    <a href="#work"><span class="en">Work</span><span class="zh">工作</span></a>
-    <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
-    <a href="#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
-  </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button id="lang-en" class="active" type="button">EN</button><span>/</span><button id="lang-zh" type="button">中文</button>
+<a class="skip-link" href="#main-content">
+  <span class="en">Skip to main content</span>
+  <span class="zh">跳至正文内容</span>
+</a>
+
+<header class="site-header" id="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">HJ</span>
+      <span class="brand-name">Huajian Jiang</span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <a href="#about" data-nav="about"><span class="en">About</span><span class="zh">关于</span></a>
+      <a href="#work" data-nav="work"><span class="en">Work</span><span class="zh">工作</span></a>
+      <a href="#research" data-nav="research"><span class="en">Research</span><span class="zh">研究</span></a>
+      <a href="#contact" data-nav="contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+    </nav>
+
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lang-en" class="active" type="button" aria-pressed="true">EN</button>
+      <button id="lang-zh" type="button" aria-pressed="false">中文</button>
+    </div>
+    <noscript class="lang-noscript">Enable JS for 中文 / 启用 JS 切换中文</noscript>
   </div>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar"></span></div>
 </header>
 
-<main id="top">
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">Singapore · Applied AI</p>
-    <h1><span class="en">Building production<br>AI agent systems.</span><span class="zh">构建可落地的<br>AI Agent 系统。</span></h1>
-    <p class="lede en">I am Huajian Jiang. I build retrieval, agent, and evaluation systems that hold up in real workflows — where evidence, latency, and failure modes matter as much as the model.</p>
-    <p class="lede zh">我是姜华健。我构建能在真实业务流程中站得住的检索、Agent 与评测系统——在那里，证据、延迟与失败模式和模型本身同样重要。</p>
-    <p class="hero-links">
-      <a class="btn" href="#work"><span class="en">Selected work</span><span class="zh">代表工作</span></a>
-      <a class="btn ghost" href="mailto:jianghuajian99@gmail.com"><span class="en">Contact</span><span class="zh">联系我</span></a>
-    </p>
-  </div>
-  <figure class="portrait"><img src="assets/profile-photo.jpg" alt="Portrait of Huajian Jiang" width="667" height="1000"></figure>
-</section>
+<main id="main-content" tabindex="-1">
+  <div id="top" class="top-anchor" aria-hidden="true"></div>
 
-<section class="stats" aria-label="Highlights">
-  <div><strong>3,000+</strong><span class="en">patient records in a multimodal clinical RAG system</span><span class="zh">多模态临床 RAG 系统覆盖的患者记录</span></div>
-  <div><strong>IJDAR</strong><span class="en">sole-author paper accepted, in production (Springer)</span><span class="zh">独立作者论文已被接收，出版中（Springer）</span></div>
-  <div><strong>4</strong><span class="en">Kaggle medals — 1 silver, 3 bronze, top 4.8–9.2%</span><span class="zh">Kaggle 奖牌——1 银 3 铜，前 4.8–9.2%</span></div>
-  <div><strong>NTU</strong><span class="en">Master of Computing in Applied AI, coursework complete</span><span class="zh">南洋理工大学应用人工智能硕士，课程已完成</span></div>
-</section>
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-copy">
+      <p class="eyebrow eyebrow-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Singapore · Applied AI</span>
+      </p>
 
-<section id="about" class="section">
-  <p class="eyebrow">01 — About</p>
-  <h2><span class="en">From operations to applied AI.</span><span class="zh">从运营一线，到应用 AI。</span></h2>
-  <div class="cols">
-    <div>
-      <p class="en">My path into AI engineering runs through five years of data analytics and cross-border supply-chain operations in China. That background is not a detour; it is the reason I build the way I do. I start from the workflow, the data constraints, and the cost of being wrong — then choose the model.</p>
-      <p class="zh">我进入 AI 工程的路径，穿过在中国五年的数据分析与跨境供应链运营。这段经历不是绕路，而是我做事方式的来源：先看业务流程、数据约束与出错的代价，再选模型。</p>
-      <p class="en">At Transnote in Singapore I built a multimodal RAG clinical agent over more than 3,000 patient records. As a researcher I built ESG-DocQA, a human-reviewed benchmark for evidence-grounded retrieval over long corporate disclosures, accepted by the <em>International Journal on Document Analysis and Recognition</em> (IJDAR).</p>
-      <p class="zh">在新加坡 Transnote，我构建了覆盖 3,000 多份患者记录的多模态 RAG 临床 Agent。作为研究者，我构建了 ESG-DocQA——一个面向长篇企业披露文件、经人工审核的证据型检索基准，已被《International Journal on Document Analysis and Recognition》(IJDAR) 接收。</p>
+      <h1 id="hero-heading">
+        <span class="en">Building production<br><span class="headline-accent">AI agent systems.</span></span>
+        <span class="zh">构建可落地的<br><span class="headline-accent">AI Agent 系统。</span></span>
+      </h1>
+
+      <p class="lede en">I am Huajian Jiang. I build retrieval, agent, and evaluation systems that hold up in real workflows — where evidence, latency, and failure modes matter as much as the model.</p>
+      <p class="lede zh">我是姜华健。我构建能在真实业务流程中站得住的检索、Agent 与评测系统——在那里，证据、延迟与失败模式和模型本身同样重要。</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">
+          <span class="en">Selected work</span>
+          <span class="zh">代表工作</span>
+          <svg class="icon-inline icon-arrow-down" viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M8 3.25v9.5m0 0-3.75-3.75M8 12.75l3.75-3.75" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="mailto:jianghuajian99@gmail.com">
+          <span class="en">Contact</span>
+          <span class="zh">联系我</span>
+        </a>
+      </div>
+
+      <div class="quick-links" aria-label="Direct links">
+        <a href="https://github.com/huajianv587" target="_blank" rel="noreferrer">
+          <svg class="icon-inline" viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0.5a7.5 7.5 0 0 0-2.37 14.62c.38.07.52-.16.52-.36v-1.27c-2.1.46-2.55-.89-2.55-.89-.34-.88-.84-1.11-.84-1.11-.69-.47.05-.46.05-.46.76.05 1.16.78 1.16.78.68 1.16 1.78.83 2.21.63.07-.49.26-.83.48-1.02-1.68-.19-3.44-.84-3.44-3.73 0-.82.3-1.5.78-2.02-.08-.19-.34-.96.07-2 0 0 .64-.2 2.09.78a7.27 7.27 0 0 1 3.8 0c1.45-.98 2.09-.78 2.09-.78.41 1.04.15 1.81.07 2 .49.52.78 1.2.78 2.02 0 2.9-1.77 3.54-3.45 3.72.27.24.51.7.51 1.41v2.09c0 .2.14.44.52.36A7.5 7.5 0 0 0 8 0.5Z"/></svg>
+          <span>GitHub</span><span class="ext-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">
+          <svg class="icon-inline" viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M2.5 1.5h11a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1Zm2.6 4.7H3.2v6.1h1.9V6.2Zm-.95-3.05a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2ZM12.8 8.8c0-1.85-.99-2.75-2.32-2.75-1.07 0-1.55.59-1.82 1V6.2H6.8c.03.56 0 6.1 0 6.1h1.86V8.9c0-.18.01-.36.07-.49.14-.36.47-.73 1.02-.73.72 0 1.01.55 1.01 1.35v3.27h1.86L12.8 8.8Z"/></svg>
+          <span>LinkedIn</span><span class="ext-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://doi.org/10.5281/zenodo.22240915" target="_blank" rel="noreferrer">
+          <svg class="icon-inline" viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true"><path d="M3.5 2.5h6.25L13 5.75V13.5H3.5v-11Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9.5 2.5V6H13M5.75 8.5h4.5M5.75 11h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <span>Zenodo DOI</span><span class="ext-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
-    <div>
-      <h3><span class="en">How I work</span><span class="zh">我的工作原则</span></h3>
-      <ul class="principles">
-        <li><strong class="en">Evidence before fluency.</strong><strong class="zh">证据先于流畅。</strong> <span class="en">Answers should cite their sources, and abstain when retrieval is weak.</span><span class="zh">回答应给出处，检索弱时应拒答。</span></li>
-        <li><strong class="en">Evaluation is the product.</strong><strong class="zh">评测即产品。</strong> <span class="en">Separate retrieval failure from generation failure; measure before shipping.</span><span class="zh">区分检索失败与生成失败；先度量，再上线。</span></li>
-        <li><strong class="en">Systems, not demos.</strong><strong class="zh">做系统，不做演示。</strong> <span class="en">State, tool use, handoff, latency, and audit trails are first-class design concerns.</span><span class="zh">状态、工具调用、人工接管、延迟与审计轨迹都是一等设计问题。</span></li>
-      </ul>
+
+    <figure class="portrait-card interactive-surface">
+      <div class="portrait-frame">
+        <img src="assets/profile-photo.jpg" alt="Portrait of Huajian Jiang" width="1280" height="1280" fetchpriority="high">
+      </div>
+      <figcaption class="portrait-caption">
+        <span class="portrait-name">Huajian Jiang</span>
+        <span class="portrait-meta">NTU · Applied AI</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="stats" aria-label="Highlights">
+    <div class="stat-card interactive-surface">
+      <strong>3,000+</strong>
+      <span class="en">patient records in a multimodal clinical RAG system</span>
+      <span class="zh">多模态临床 RAG 系统覆盖的患者记录</span>
     </div>
-  </div>
-</section>
-
-<section id="work" class="section">
-  <p class="eyebrow">02 — Work</p>
-  <h2><span class="en">Selected work</span><span class="zh">代表工作</span></h2>
-
-  <article class="case">
-    <div class="case-meta"><span>2026</span><span>Transnote · Singapore</span><span class="en">AI Engineer Intern</span><span class="zh">AI 工程师实习生</span></div>
-    <div>
-      <h3><span class="en">Multimodal clinical RAG agent</span><span class="zh">多模态临床 RAG Agent</span></h3>
-      <p class="en">A pre-consultation triage and reporting system over 3,000+ patient records spanning text, medical images, and interaction logs. Hybrid dense-and-keyword retrieval with reranking, source-cited generation, stateful multi-turn memory, dynamic tool calling, speech-to-text, confidence scoring, and human handoff when the system should not answer alone.</p>
-      <p class="zh">一个覆盖 3,000 多份患者记录的预问诊分诊与报告系统，数据横跨文本、医学影像与交互日志。混合稠密与关键词检索加再排序、带出处的生成、有状态多轮记忆、动态工具调用、语音转文字、置信度评分，以及系统不应独自回答时的人工接管。</p>
-      <ul class="metrics">
-        <li><strong>&lt;1s</strong> <span class="en">response time in internal testing</span><span class="zh">内部测试响应时间</span></li>
-        <li><strong>−30%</strong> <span class="en">customer-service takeover time</span><span class="zh">客服接管时间</span></li>
-        <li><strong>+12%</strong> <span class="en">triage accuracy in internal evaluation</span><span class="zh">内部评测分诊准确率</span></li>
-        <li><strong>15+</strong> <span class="en">intent-routing edge cases resolved</span><span class="zh">已解决的意图路由边界情况</span></li>
-      </ul>
-      <p class="en">I also built the evaluation harness behind those numbers — cross-model and department-specific prompt benchmarking, staged rollouts, and online A/B testing — and fine-tuned models with supervised fine-tuning, multi-turn dialogue alignment, and department-specific prompt architectures, iterated weekly against new data.</p>
-      <p class="zh">这些数字背后的评测体系也是我建的：跨模型与分科室的提示词基准、分阶段上线与在线 A/B 测试；同时以监督微调、多轮对话对齐与分科室提示架构微调模型，每周用新数据迭代。</p>
-      <p class="stack">Python · PyTorch · Hugging Face · LangGraph · FastAPI · Docker · AWS SageMaker · QLoRA</p>
+    <div class="stat-card interactive-surface">
+      <strong>IJDAR</strong>
+      <span class="en">sole-author paper accepted, in production (Springer)</span>
+      <span class="zh">独立作者论文已被接收，出版中（Springer）</span>
     </div>
-  </article>
-
-  <article class="case">
-    <div class="case-meta"><span>2026</span><span>NTU Pinnacle Finalist</span></div>
-    <div>
-      <h3>SymFace — <span class="en">AR &amp; wellness AI</span><span class="zh">AR 与健康 AI</span></h3>
-      <p class="en">An iOS/watchOS prototype combining ARKit TrueDepth facial-mesh tracking (100+ facial points at 30 Hz), HealthKit context, local persistence, AI service routing, and Apple Watch synchronisation. Scan-to-report workflows, facial-point annotation, structured plan generation, and repeatable facial-training metrics — a wellness and self-observation prototype, not a clinically validated product.</p>
-      <p class="zh">一个 iOS/watchOS 原型，结合 ARKit TrueDepth 面部网格追踪（100 多个面部点、30 Hz）、HealthKit 上下文、本地持久化、AI 服务路由与 Apple Watch 同步。包含扫描到报告流程、面部点标注、结构化计划生成与可重复的面部训练指标——这是健康与自我观察原型，并非临床验证产品。</p>
-      <p class="stack">SwiftUI · ARKit · SceneKit · HealthKit · Apple Foundation Models · <a href="https://github.com/huajianv587/symface-ar-wellness-ai" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+    <div class="stat-card interactive-surface">
+      <strong>4</strong>
+      <span class="en">Kaggle medals — 1 silver, 3 bronze, top 4.8–9.2%</span>
+      <span class="zh">Kaggle 奖牌——1 银 3 铜，前 4.8–9.2%</span>
     </div>
-  </article>
-
-  <article class="case">
-    <div class="case-meta"><span>2025–2026</span><span class="en">Independent systems</span><span class="zh">独立系统</span></div>
-    <div>
-      <h3><span class="en">ESG Alpha Engine &amp; RL quant agent</span><span class="zh">ESG Alpha Engine 与强化学习量化 Agent</span></h3>
-      <p class="en">ESG Alpha Engine is a four-agent LangGraph system over corporate disclosures: LlamaIndex ingestion, Qdrant hybrid retrieval (BM25 + dense, reciprocal-rank fusion), a QLoRA fine-tuned Qwen3-8B, and FastAPI deployment. The companion RL quant agent trains a Soft Actor-Critic policy with ESG signals under CVaR-95 risk control, evaluated by backtesting (Sharpe 2.66, Sortino 4.98 in backtest) and Alpaca paper trading. Backtest results are not live-trading performance.</p>
-      <p class="zh">ESG Alpha Engine 是一个面向企业披露文件的四 Agent LangGraph 系统：LlamaIndex 摄取、Qdrant 混合检索（BM25 + 稠密、倒数排名融合）、QLoRA 微调的 Qwen3-8B 与 FastAPI 部署。配套的强化学习量化 Agent 以 ESG 信号训练 Soft Actor-Critic 策略，在 CVaR-95 风险控制下经回测评估（回测 Sharpe 2.66、Sortino 4.98）并做 Alpaca 模拟交易。回测结果不代表实盘表现。</p>
-      <p class="stack">LangGraph · LlamaIndex · Qdrant · QLoRA · FastAPI · SAC</p>
+    <div class="stat-card interactive-surface">
+      <strong>NTU</strong>
+      <span class="en">Master of Computing in Applied AI, coursework complete</span>
+      <span class="zh">南洋理工大学应用人工智能硕士，课程已完成</span>
     </div>
-  </article>
+  </section>
 
-  <article class="case">
-    <div class="case-meta"><span>2021–2025</span><span>Huafon Group · Wenzhou</span></div>
-    <div>
-      <h3><span class="en">Cross-border operations, at scale</span><span class="zh">大规模跨境运营</span></h3>
-      <p class="en">Procurement-import customs operations for cross-border trade: HS classification, letters of credit, bills of lading and certificates of origin, supplier coordination, and demand forecasting. I applied should-cost modelling and LLM-assisted consumption analytics to inventory planning, delivering SGD 390K per year in cost savings.</p>
-      <p class="zh">跨境贸易的采购进口关务运营：HS 编码归类、信用证、提单与原产地证书、供应商协调与需求预测。我将应有成本建模与 LLM 辅助的消费分析用于库存计划，每年节约成本 SGD 390K。</p>
+  <section id="about" class="section" aria-labelledby="about-heading">
+    <div class="section-header">
+      <p class="eyebrow"><span class="section-num">01</span><span>About</span></p>
+      <h2 id="about-heading"><span class="en">From operations to applied AI.</span><span class="zh">从运营一线，到应用 AI。</span></h2>
     </div>
-  </article>
 
-  <article class="case">
-    <div class="case-meta"><span>2020–2021</span><span>Niulanda Machinery · Wenzhou</span></div>
-    <div>
-      <h3><span class="en">Data analytics foundations</span><span class="zh">数据分析根基</span></h3>
-      <p class="en">Relational data structures for 1,000+ cross-border trade records, 10+ automated BI dashboards and executive reporting workflows, and cohort analysis with A/B testing across 40+ client accounts — work that drove a 50%+ increase in repeat business and saved four hours of reporting work per week.</p>
-      <p class="zh">为 1,000 多条跨境贸易记录建立关系型数据结构，自动化 10 多个 BI 仪表盘与高管报告流程，并对 40 多个客户账户做队列分析与 A/B 测试——推动复购增长 50% 以上，每周节省四小时报告工作。</p>
-      <p class="stack">SQL · MySQL · Power BI · ETL · A/B testing</p>
+    <div class="about-grid">
+      <div class="prose-col">
+        <p class="en">My path into AI engineering runs through five years of data analytics and cross-border supply-chain operations in China. That background is not a detour; it is the reason I build the way I do. I start from the workflow, the data constraints, and the cost of being wrong — then choose the model.</p>
+        <p class="zh">我进入 AI 工程的路径，穿过在中国五年的数据分析与跨境供应链运营。这段经历不是绕路，而是我做事方式的来源：先看业务流程、数据约束与出错的代价，再选模型。</p>
+        <p class="en">At Transnote in Singapore I built a multimodal RAG clinical agent over more than 3,000 patient records. As a researcher I built ESG-DocQA, a human-reviewed benchmark for evidence-grounded retrieval over long corporate disclosures, accepted by the <em>International Journal on Document Analysis and Recognition</em> (IJDAR).</p>
+        <p class="zh">在新加坡 Transnote，我构建了覆盖 3,000 多份患者记录的多模态 RAG 临床 Agent。作为研究者，我构建了 ESG-DocQA——一个面向长篇企业披露文件、经人工审核的证据型检索基准，已被《International Journal on Document Analysis and Recognition》(IJDAR) 接收。</p>
+      </div>
+
+      <aside class="principles-card interactive-surface" aria-labelledby="principles-heading">
+        <h3 id="principles-heading"><span class="en">How I work</span><span class="zh">我的工作原则</span></h3>
+        <ol class="principles">
+          <li>
+            <span class="principle-index" aria-hidden="true">01</span>
+            <div class="principle-body">
+              <strong class="en">Evidence before fluency.</strong>
+              <strong class="zh">证据先于流畅。</strong>
+              <span class="en">Answers should cite their sources, and abstain when retrieval is weak.</span>
+              <span class="zh">回答应给出处，检索弱时应拒答。</span>
+            </div>
+          </li>
+          <li>
+            <span class="principle-index" aria-hidden="true">02</span>
+            <div class="principle-body">
+              <strong class="en">Evaluation is the product.</strong>
+              <strong class="zh">评测即产品。</strong>
+              <span class="en">Separate retrieval failure from generation failure; measure before shipping.</span>
+              <span class="zh">区分检索失败与生成失败；先度量，再上线。</span>
+            </div>
+          </li>
+          <li>
+            <span class="principle-index" aria-hidden="true">03</span>
+            <div class="principle-body">
+              <strong class="en">Systems, not demos.</strong>
+              <strong class="zh">做系统，不做演示。</strong>
+              <span class="en">State, tool use, handoff, latency, and audit trails are first-class design concerns.</span>
+              <span class="zh">状态、工具调用、人工接管、延迟与审计轨迹都是一等设计问题。</span>
+            </div>
+          </li>
+        </ol>
+      </aside>
     </div>
-  </article>
-</section>
+  </section>
 
-<section id="research" class="section">
-  <p class="eyebrow">03 — Research</p>
-  <h2><span class="en">Research</span><span class="zh">研究</span></h2>
-  <article class="case">
-    <div class="case-meta"><span>IJDAR · Springer</span><span class="en">Accepted, in production</span><span class="zh">已接收，出版中</span><span class="en">Sole author</span><span class="zh">独立作者</span></div>
-    <div>
-      <h3>ESG-DocQA: <span class="en">A Human-Reviewed Benchmark and Controlled Retrieval Evaluation</span><span class="zh">人工审核基准与受控检索评测</span></h3>
-      <p class="en">Long corporate sustainability reports are where retrieval systems quietly fail: the evidence is buried across hundreds of pages, and fluent answers hide missing pages. ESG-DocQA is a human-reviewed benchmark for evidence-grounded retrieval over these disclosures, with controlled comparisons of sparse, dense, and hybrid retrieval under question-only access — separating retrieval failure from generation failure instead of reporting one blended score.</p>
-      <p class="zh">长篇企业可持续发展报告正是检索系统悄然失败的地方：证据埋在数百页之中，流畅的回答掩盖了缺失的页面。ESG-DocQA 是一个面向这类披露文件、经人工审核的证据型检索基准，在仅给问题的条件下受控比较稀疏、稠密与混合检索——把检索失败与生成失败分开，而不是报一个混合分数。</p>
-      <p class="en">Dataset, code, and evaluation artifacts are released on Zenodo.</p>
-      <p class="zh">数据集、代码与评测产物已发布于 Zenodo。</p>
-      <p class="stack"><a href="https://doi.org/10.5281/zenodo.22240915" target="_blank" rel="noreferrer">Zenodo DOI 10.5281/zenodo.22240915 ↗</a> · <span class="en">Journal DOI</span><span class="zh">期刊 DOI</span> 10.1007/s10032-026-00638-x</p>
+  <section id="work" class="section" aria-labelledby="work-heading">
+    <div class="section-header">
+      <p class="eyebrow"><span class="section-num">02</span><span>Work</span></p>
+      <h2 id="work-heading"><span class="en">Selected work</span><span class="zh">代表工作</span></h2>
     </div>
-  </article>
 
-  <div class="cols awards">
-    <div>
-      <h3><span class="en">Kaggle — 4 medals</span><span class="zh">Kaggle——4 枚奖牌</span></h3>
-      <ul>
-        <li><strong>Silver</strong> · NeurIPS Ariel Data Challenge 2024 — <span class="en">rank 56 of 1,151, top 4.8%</span><span class="zh">第 56 / 1,151 名，前 4.8%</span></li>
-        <li><strong>Bronze</strong> · Vesuvius Challenge, Surface Detection — <span class="en">rank 85 of 1,391, top 6.1%</span><span class="zh">第 85 / 1,391 名，前 6.1%</span></li>
-        <li><strong>Bronze</strong> · UM Game-Playing Strength of MCTS Variants — <span class="en">rank 119 of 1,608, top 7.4%</span><span class="zh">第 119 / 1,608 名，前 7.4%</span></li>
-        <li><strong>Bronze</strong> · AI Mathematical Olympiad, Progress Prize 3 — <span class="en">rank 383 of 4,138, top 9.2%</span><span class="zh">第 383 / 4,138 名，前 9.2%</span></li>
-      </ul>
+    <div class="case-list">
+      <article class="case case-featured interactive-surface">
+        <div class="case-meta">
+          <span class="meta-period">2026</span>
+          <span class="meta-org">Transnote · Singapore</span>
+          <span class="meta-role en">AI Engineer Intern</span>
+          <span class="meta-role zh">AI 工程师实习生</span>
+        </div>
+        <div class="case-body">
+          <h3><span class="en">Multimodal clinical RAG agent</span><span class="zh">多模态临床 RAG Agent</span></h3>
+          <p class="en">A pre-consultation triage and reporting system over 3,000+ patient records spanning text, medical images, and interaction logs. Hybrid dense-and-keyword retrieval with reranking, source-cited generation, stateful multi-turn memory, dynamic tool calling, speech-to-text, confidence scoring, and human handoff when the system should not answer alone.</p>
+          <p class="zh">一个覆盖 3,000 多份患者记录的预问诊分诊与报告系统，数据横跨文本、医学影像与交互日志。混合稠密与关键词检索加再排序、带出处的生成、有状态多轮记忆、动态工具调用、语音转文字、置信度评分，以及系统不应独自回答时的人工接管。</p>
+
+          <ul class="metrics" aria-label="Key evaluation metrics">
+            <li>
+              <strong>&lt;1s</strong>
+              <span class="en">response time in internal testing</span>
+              <span class="zh">内部测试响应时间</span>
+            </li>
+            <li>
+              <strong>−30%</strong>
+              <span class="en">customer-service takeover time</span>
+              <span class="zh">客服接管时间</span>
+            </li>
+            <li>
+              <strong>+12%</strong>
+              <span class="en">triage accuracy in internal evaluation</span>
+              <span class="zh">内部评测分诊准确率</span>
+            </li>
+            <li>
+              <strong>15+</strong>
+              <span class="en">intent-routing edge cases resolved</span>
+              <span class="zh">已解决的意图路由边界情况</span>
+            </li>
+          </ul>
+
+          <p class="en">I also built the evaluation harness behind those numbers — cross-model and department-specific prompt benchmarking, staged rollouts, and online A/B testing — and fine-tuned models with supervised fine-tuning, multi-turn dialogue alignment, and department-specific prompt architectures, iterated weekly against new data.</p>
+          <p class="zh">这些数字背后的评测体系也是我建的：跨模型与分科室的提示词基准、分阶段上线与在线 A/B 测试；同时以监督微调、多轮对话对齐与分科室提示架构微调模型，每周用新数据迭代。</p>
+
+          <ul class="tag-list" aria-label="Technologies">
+            <li>Python</li>
+            <li>PyTorch</li>
+            <li>Hugging Face</li>
+            <li>LangGraph</li>
+            <li>FastAPI</li>
+            <li>Docker</li>
+            <li>AWS SageMaker</li>
+            <li>QLoRA</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case interactive-surface">
+        <div class="case-meta">
+          <span class="meta-period">2026</span>
+          <span class="meta-org">NTU Pinnacle Finalist</span>
+        </div>
+        <div class="case-body">
+          <div class="case-title-row">
+            <h3>SymFace — <span class="en">AR &amp; wellness AI</span><span class="zh">AR 与健康 AI</span></h3>
+            <a class="case-link-pill" href="https://github.com/huajianv587/symface-ar-wellness-ai" target="_blank" rel="noreferrer">
+              <span>GitHub</span><span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="en">An iOS/watchOS prototype combining ARKit TrueDepth facial-mesh tracking (100+ facial points at 30 Hz), HealthKit context, local persistence, AI service routing, and Apple Watch synchronisation. Scan-to-report workflows, facial-point annotation, structured plan generation, and repeatable facial-training metrics — a wellness and self-observation prototype, not a clinically validated product.</p>
+          <p class="zh">一个 iOS/watchOS 原型，结合 ARKit TrueDepth 面部网格追踪（100 多个面部点、30 Hz）、HealthKit 上下文、本地持久化、AI 服务路由与 Apple Watch 同步。包含扫描到报告流程、面部点标注、结构化计划生成与可重复的面部训练指标——这是健康与自我观察原型，并非临床验证产品。</p>
+          <ul class="tag-list" aria-label="Technologies">
+            <li>SwiftUI</li>
+            <li>ARKit</li>
+            <li>SceneKit</li>
+            <li>HealthKit</li>
+            <li>Apple Foundation Models</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case interactive-surface">
+        <div class="case-meta">
+          <span class="meta-period">2025–2026</span>
+          <span class="meta-org en">Independent systems</span>
+          <span class="meta-org zh">独立系统</span>
+        </div>
+        <div class="case-body">
+          <h3><span class="en">ESG Alpha Engine &amp; RL quant agent</span><span class="zh">ESG Alpha Engine 与强化学习量化 Agent</span></h3>
+          <p class="en">ESG Alpha Engine is a four-agent LangGraph system over corporate disclosures: LlamaIndex ingestion, Qdrant hybrid retrieval (BM25 + dense, reciprocal-rank fusion), a QLoRA fine-tuned Qwen3-8B, and FastAPI deployment. The companion RL quant agent trains a Soft Actor-Critic policy with ESG signals under CVaR-95 risk control, evaluated by backtesting (Sharpe 2.66, Sortino 4.98 in backtest) and Alpaca paper trading. Backtest results are not live-trading performance.</p>
+          <p class="zh">ESG Alpha Engine 是一个面向企业披露文件的四 Agent LangGraph 系统：LlamaIndex 摄取、Qdrant 混合检索（BM25 + 稠密、倒数排名融合）、QLoRA 微调的 Qwen3-8B 与 FastAPI 部署。配套的强化学习量化 Agent 以 ESG 信号训练 Soft Actor-Critic 策略，在 CVaR-95 风险控制下经回测评估（回测 Sharpe 2.66、Sortino 4.98）并做 Alpaca 模拟交易。回测结果不代表实盘表现。</p>
+          <ul class="tag-list" aria-label="Technologies">
+            <li>LangGraph</li>
+            <li>LlamaIndex</li>
+            <li>Qdrant</li>
+            <li>QLoRA</li>
+            <li>FastAPI</li>
+            <li>SAC</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case interactive-surface">
+        <div class="case-meta">
+          <span class="meta-period">2021–2025</span>
+          <span class="meta-org">Huafon Group · Wenzhou</span>
+        </div>
+        <div class="case-body">
+          <h3><span class="en">Cross-border operations, at scale</span><span class="zh">大规模跨境运营</span></h3>
+          <p class="en">Procurement-import customs operations for cross-border trade: HS classification, letters of credit, bills of lading and certificates of origin, supplier coordination, and demand forecasting. I applied should-cost modelling and LLM-assisted consumption analytics to inventory planning, delivering SGD 390K per year in cost savings.</p>
+          <p class="zh">跨境贸易的采购进口关务运营：HS 编码归类、信用证、提单与原产地证书、供应商协调与需求预测。我将应有成本建模与 LLM 辅助的消费分析用于库存计划，每年节约成本 SGD 390K。</p>
+        </div>
+      </article>
+
+      <article class="case interactive-surface">
+        <div class="case-meta">
+          <span class="meta-period">2020–2021</span>
+          <span class="meta-org">Niulanda Machinery · Wenzhou</span>
+        </div>
+        <div class="case-body">
+          <h3><span class="en">Data analytics foundations</span><span class="zh">数据分析根基</span></h3>
+          <p class="en">Relational data structures for 1,000+ cross-border trade records, 10+ automated BI dashboards and executive reporting workflows, and cohort analysis with A/B testing across 40+ client accounts — work that drove a 50%+ increase in repeat business and saved four hours of reporting work per week.</p>
+          <p class="zh">为 1,000 多条跨境贸易记录建立关系型数据结构，自动化 10 多个 BI 仪表盘与高管报告流程，并对 40 多个客户账户做队列分析与 A/B 测试——推动复购增长 50% 以上，每周节省四小时报告工作。</p>
+          <ul class="tag-list" aria-label="Technologies">
+            <li>SQL</li>
+            <li>MySQL</li>
+            <li>Power BI</li>
+            <li>ETL</li>
+            <li>A/B testing</li>
+          </ul>
+        </div>
+      </article>
     </div>
-    <div>
-      <h3><span class="en">Education &amp; credentials</span><span class="zh">教育与证书</span></h3>
-      <ul>
-        <li><strong>Nanyang Technological University</strong> — <span class="en">Master of Computing in Applied AI, 2025–2026; all 12 courses complete, CGPA 3.84/5.0; formal graduation July 2027.</span><span class="zh">应用人工智能计算硕士，2025–2026；12 门课程全部完成，CGPA 3.84/5.0；2027 年 7 月正式毕业。</span></li>
-        <li><strong>Xijing University</strong> — <span class="en">BA International Business (English), 2016–2020, GPA 3.85/4.00.</span><span class="zh">国际商务（英语）学士，2016–2020，GPA 3.85/4.00。</span></li>
-        <li><strong>CFA Institute</strong> — <span class="en">ESG Investing Certificate, July 2025.</span><span class="zh">ESG 投资证书，2025 年 7 月。</span></li>
-        <li><strong>CS50</strong> — CS50x · CS50P · CS50AI · CS50SQL · CS50R.</li>
-      </ul>
+  </section>
+
+  <section id="research" class="section" aria-labelledby="research-heading">
+    <div class="section-header">
+      <p class="eyebrow"><span class="section-num">03</span><span>Research</span></p>
+      <h2 id="research-heading"><span class="en">Research</span><span class="zh">研究</span></h2>
     </div>
-  </div>
 
-  <div class="skills">
-    <h3><span class="en">Capabilities</span><span class="zh">能力</span></h3>
-    <p><span class="en">Agent systems &amp; RAG</span><span class="zh">Agent 系统与 RAG</span> — LangGraph · LlamaIndex · Qdrant · hybrid retrieval · reranking · tool calling · memory · guardrails</p>
-    <p><span class="en">Models &amp; evaluation</span><span class="zh">模型与评测</span> — PyTorch · Hugging Face · QLoRA / DoRA / PiSSA · SFT · evaluation harnesses · A/B testing</p>
-    <p><span class="en">Engineering</span><span class="zh">工程</span> — Python · SQL · FastAPI · Docker · AWS SageMaker · Git</p>
-  </div>
-</section>
+    <article class="case case-research interactive-surface">
+      <div class="case-meta">
+        <span class="meta-period">IJDAR · Springer</span>
+        <span class="meta-org en">Accepted, in production</span>
+        <span class="meta-org zh">已接收，出版中</span>
+        <span class="meta-role en">Sole author</span>
+        <span class="meta-role zh">独立作者</span>
+      </div>
+      <div class="case-body">
+        <h3>ESG-DocQA: <span class="en">A Human-Reviewed Benchmark and Controlled Retrieval Evaluation</span><span class="zh">人工审核基准与受控检索评测</span></h3>
+        <p class="en">Long corporate sustainability reports are where retrieval systems quietly fail: the evidence is buried across hundreds of pages, and fluent answers hide missing pages. ESG-DocQA is a human-reviewed benchmark for evidence-grounded retrieval over these disclosures, with controlled comparisons of sparse, dense, and hybrid retrieval under question-only access — separating retrieval failure from generation failure instead of reporting one blended score.</p>
+        <p class="zh">长篇企业可持续发展报告正是检索系统悄然失败的地方：证据埋在数百页之中，流畅的回答掩盖了缺失的页面。ESG-DocQA 是一个面向这类披露文件、经人工审核的证据型检索基准，在仅给问题的条件下受控比较稀疏、稠密与混合检索——把检索失败与生成失败分开，而不是报一个混合分数。</p>
+        <p class="en">Dataset, code, and evaluation artifacts are released on Zenodo.</p>
+        <p class="zh">数据集、代码与评测产物已发布于 Zenodo。</p>
 
-<section id="contact" class="section contact">
-  <p class="eyebrow">04 — Contact</p>
-  <h2><span class="en">Let’s talk about systems<br>that have to work.</span><span class="zh">聊聊那些<br>必须真正跑起来的系统。</span></h2>
-  <p class="contact-links">
-    <a href="mailto:jianghuajian99@gmail.com">jianghuajian99@gmail.com</a>
-    <a href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-    <a href="https://github.com/huajianv587" target="_blank" rel="noreferrer">GitHub ↗</a>
-  </p>
-</section>
+        <div class="doi-bar">
+          <a class="case-link-pill doi-primary" href="https://doi.org/10.5281/zenodo.22240915" target="_blank" rel="noreferrer">
+            <span>Zenodo DOI 10.5281/zenodo.22240915</span><span class="ext-arrow" aria-hidden="true">↗</span>
+          </a>
+          <span class="doi-chip">
+            <span class="en">Journal DOI</span><span class="zh">期刊 DOI</span>
+            <code>10.1007/s10032-026-00638-x</code>
+            <button type="button" class="copy-btn js-only" data-copy="10.1007/s10032-026-00638-x" aria-label="Copy Journal DOI">
+              <span class="copy-label-default"><span class="en">Copy</span><span class="zh">复制</span></span>
+              <span class="copy-label-done" aria-hidden="true"><span class="en">Copied</span><span class="zh">已复制</span></span>
+            </button>
+          </span>
+        </div>
+      </div>
+    </article>
+
+    <div class="credentials-grid">
+      <div class="panel-card interactive-surface">
+        <h3><span class="en">Kaggle — 4 medals</span><span class="zh">Kaggle——4 枚奖牌</span></h3>
+        <ul class="medal-list">
+          <li>
+            <span class="medal-badge medal-silver">Silver</span>
+            <div class="medal-detail">
+              <strong class="medal-title">NeurIPS Ariel Data Challenge 2024</strong>
+              <span class="medal-rank en">rank 56 of 1,151, top 4.8%</span>
+              <span class="medal-rank zh">第 56 / 1,151 名，前 4.8%</span>
+            </div>
+          </li>
+          <li>
+            <span class="medal-badge medal-bronze">Bronze</span>
+            <div class="medal-detail">
+              <strong class="medal-title">Vesuvius Challenge, Surface Detection</strong>
+              <span class="medal-rank en">rank 85 of 1,391, top 6.1%</span>
+              <span class="medal-rank zh">第 85 / 1,391 名，前 6.1%</span>
+            </div>
+          </li>
+          <li>
+            <span class="medal-badge medal-bronze">Bronze</span>
+            <div class="medal-detail">
+              <strong class="medal-title">UM Game-Playing Strength of MCTS Variants</strong>
+              <span class="medal-rank en">rank 119 of 1,608, top 7.4%</span>
+              <span class="medal-rank zh">第 119 / 1,608 名，前 7.4%</span>
+            </div>
+          </li>
+          <li>
+            <span class="medal-badge medal-bronze">Bronze</span>
+            <div class="medal-detail">
+              <strong class="medal-title">AI Mathematical Olympiad, Progress Prize 3</strong>
+              <span class="medal-rank en">rank 383 of 4,138, top 9.2%</span>
+              <span class="medal-rank zh">第 383 / 4,138 名，前 9.2%</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel-card interactive-surface">
+        <h3><span class="en">Education &amp; credentials</span><span class="zh">教育与证书</span></h3>
+        <ul class="edu-list">
+          <li>
+            <strong class="edu-org">Nanyang Technological University</strong>
+            <span class="edu-desc en">Master of Computing in Applied AI, 2025–2026; all 12 courses complete, CGPA 3.84/5.0; formal graduation July 2027.</span>
+            <span class="edu-desc zh">应用人工智能计算硕士，2025–2026；12 门课程全部完成，CGPA 3.84/5.0；2027 年 7 月正式毕业。</span>
+          </li>
+          <li>
+            <strong class="edu-org">Xijing University</strong>
+            <span class="edu-desc en">BA International Business (English), 2016–2020, GPA 3.85/4.00.</span>
+            <span class="edu-desc zh">国际商务（英语）学士，2016–2020，GPA 3.85/4.00。</span>
+          </li>
+          <li>
+            <strong class="edu-org">CFA Institute</strong>
+            <span class="edu-desc en">ESG Investing Certificate, July 2025.</span>
+            <span class="edu-desc zh">ESG 投资证书，2025 年 7 月。</span>
+          </li>
+          <li>
+            <strong class="edu-org">CS50</strong>
+            <span class="edu-desc">CS50x · CS50P · CS50AI · CS50SQL · CS50R.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="capabilities">
+      <h3><span class="en">Capabilities</span><span class="zh">能力</span></h3>
+      <div class="capabilities-grid">
+        <div class="cap-card interactive-surface">
+          <h4><span class="en">Agent systems &amp; RAG</span><span class="zh">Agent 系统与 RAG</span></h4>
+          <ul class="tag-list">
+            <li>LangGraph</li>
+            <li>LlamaIndex</li>
+            <li>Qdrant</li>
+            <li>hybrid retrieval</li>
+            <li>reranking</li>
+            <li>tool calling</li>
+            <li>memory</li>
+            <li>guardrails</li>
+          </ul>
+        </div>
+        <div class="cap-card interactive-surface">
+          <h4><span class="en">Models &amp; evaluation</span><span class="zh">模型与评测</span></h4>
+          <ul class="tag-list">
+            <li>PyTorch</li>
+            <li>Hugging Face</li>
+            <li>QLoRA / DoRA / PiSSA</li>
+            <li>SFT</li>
+            <li>evaluation harnesses</li>
+            <li>A/B testing</li>
+          </ul>
+        </div>
+        <div class="cap-card interactive-surface">
+          <h4><span class="en">Engineering</span><span class="zh">工程</span></h4>
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>FastAPI</li>
+            <li>Docker</li>
+            <li>AWS SageMaker</li>
+            <li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+    <div class="contact-card">
+      <p class="eyebrow eyebrow-light"><span class="section-num">04</span><span>Contact</span></p>
+      <h2 id="contact-heading"><span class="en">Let’s talk about systems<br>that have to work.</span><span class="zh">聊聊那些<br>必须真正跑起来的系统。</span></h2>
+      <div class="contact-links">
+        <div class="contact-email-group">
+          <a class="contact-btn contact-btn-primary" href="mailto:jianghuajian99@gmail.com">
+            <svg class="icon-inline" viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><rect x="2" y="3.25" width="12" height="9.5" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="m2.75 4.5 5.25 4 5.25-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>jianghuajian99@gmail.com</span>
+          </a>
+          <button type="button" class="copy-btn copy-btn-dark js-only" data-copy="jianghuajian99@gmail.com" aria-label="Copy email address">
+            <span class="copy-label-default"><span class="en">Copy</span><span class="zh">复制</span></span>
+            <span class="copy-label-done" aria-hidden="true"><span class="en">Copied</span><span class="zh">已复制</span></span>
+          </button>
+        </div>
+        <a class="contact-btn contact-btn-outline" href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">
+          <span>LinkedIn</span><span class="ext-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-btn contact-btn-outline" href="https://github.com/huajianv587" target="_blank" rel="noreferrer">
+          <span>GitHub</span><span class="ext-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><span>Huajian Jiang · Singapore</span><span>huajian.me</span></footer>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Huajian Jiang · Singapore</span>
+    <div class="footer-right">
+      <span>huajian.me</span>
+      <a class="back-to-top" href="#top">
+        <span class="en">Top</span><span class="zh">顶部</span>
+        <span aria-hidden="true">↑</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
 </body>
 </html>
