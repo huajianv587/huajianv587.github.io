@@ -57,6 +57,7 @@ html {
   scroll-padding-top: var(--header-offset);
   -webkit-text-size-adjust: 100%;
   background: var(--bg);
+  overflow-x: clip;
 }
 
 body {
@@ -360,7 +361,7 @@ main {
 .hero::before {
   content: "";
   position: absolute;
-  inset: 0 -1.5rem;
+  inset: 0;
   z-index: -1;
   background-image: radial-gradient(rgba(15, 23, 42, 0.09) 1px, transparent 1px);
   background-size: 26px 26px;
@@ -684,6 +685,8 @@ body[data-lang="zh"] .lede {
   font-size: 0.98rem;
   line-height: 1.58;
   color: var(--ink-body);
+  text-wrap: pretty;
+  line-break: strict;
 }
 
 body[data-lang="zh"] .stat-card span {
@@ -950,6 +953,21 @@ body[data-lang="zh"] .case-research .case-body p {
   font-weight: 660;
   color: var(--ink);
   line-height: 1.42;
+  text-wrap: pretty;
+  line-break: strict;
+}
+
+.meta-sub {
+  font-size: 0.94rem;
+  font-weight: 560;
+  color: var(--ink-body);
+  line-height: 1.46;
+  text-wrap: pretty;
+  line-break: strict;
+}
+
+body[data-lang="zh"] .meta-sub {
+  font-size: 0.95rem;
 }
 
 .meta-role {
@@ -1497,7 +1515,7 @@ body[data-lang="zh"] .contact-card h2 {
 /* Responsive Breakpoints */
 @media (max-width: 1120px) {
   :root {
-    --rail-width: 184px;
+    --rail-width: 196px;
   }
 
   .hero {
@@ -1574,6 +1592,12 @@ body[data-lang="zh"] .contact-card h2 {
     gap: 0.5rem 0.85rem;
     padding-bottom: 0.8rem;
     border-bottom: 1px solid var(--line);
+  }
+
+  .case-meta-layered {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.34rem;
   }
 
   .case-featured .meta-role::before,
