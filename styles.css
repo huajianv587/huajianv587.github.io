@@ -697,6 +697,10 @@ body[data-lang="zh"] .stat-card span {
   padding: clamp(3.8rem, 7.2vw, 5.8rem) 0 0.5rem;
 }
 
+.section:last-of-type {
+  padding-bottom: clamp(3rem, 6vw, 4.75rem);
+}
+
 .section-header {
   margin-bottom: clamp(1.85rem, 3.6vw, 2.6rem);
   padding-bottom: 1.15rem;
@@ -809,6 +813,8 @@ body[data-lang="zh"] h3 {
   color: var(--ink-body);
   font-size: 1rem;
   line-height: 1.68;
+  text-wrap: pretty;
+  line-break: strict;
 }
 
 body[data-lang="zh"] .principle-body {

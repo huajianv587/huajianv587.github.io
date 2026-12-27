@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://huajian.me/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script>document.documentElement.classList.add('js-enabled');</script>
-<link rel="stylesheet" href="styles.css?v=20261227-2">
+<link rel="stylesheet" href="styles.css?v=20261227-3">
 <script src="script.js?v=20261227-1" defer></script>
 </head>
 <body data-lang="en">
@@ -25,14 +25,13 @@
   <div class="nav-inner">
     <a class="brand" href="#top">
       <span class="brand-mark" aria-hidden="true">HJ</span>
-      <span class="brand-name">Huajian Jiang</span>
+      <span class="brand-name"><span class="en">Huajian Jiang</span><span class="zh">姜华健</span></span>
     </a>
 
     <nav class="primary-nav" aria-label="Primary">
       <a href="#about" data-nav="about"><span class="en">About</span><span class="zh">关于</span></a>
       <a href="#work" data-nav="work"><span class="en">Work</span><span class="zh">工作</span></a>
       <a href="#research" data-nav="research"><span class="en">Research</span><span class="zh">研究</span></a>
-      <a href="#contact" data-nav="contact"><span class="en">Contact</span><span class="zh">联系</span></a>
     </nav>
 
     <div class="lang" role="group" aria-label="Language">
@@ -127,15 +126,15 @@
   <section id="about" class="section" aria-labelledby="about-heading">
     <div class="section-header">
       <p class="eyebrow"><span class="section-num">01</span><span>About</span></p>
-      <h2 id="about-heading"><span class="en">From operations to applied AI.</span><span class="zh">从运营一线，到应用 AI。</span></h2>
+      <h2 id="about-heading"><span class="en">From the business frontline to applied AI.</span><span class="zh">从业务一线，到应用 AI。</span></h2>
     </div>
 
     <div class="about-grid">
       <div class="prose-col">
         <p class="en">My path into AI engineering runs through five years of data analytics and cross-border supply-chain operations in China. That background is not a detour; it is the reason I build the way I do. I start from the workflow, the data constraints, and the cost of being wrong — then choose the model.</p>
-        <p class="zh">我进入 AI 工程的路径，穿过在中国五年的数据分析与跨境供应链运营。这段经历不是绕路，而是我做事方式的来源：先看业务流程、数据约束与出错的代价，再选模型。</p>
+        <p class="zh">进入 AI 工程之前，我在中国做了五年数据分析与跨境供应链运营。这段一线业务经历塑造了我的工程习惯：先理清业务流程、数据边界和出错成本，再决定模型与技术方案。</p>
         <p class="en">At Transnote in Singapore I built a multimodal RAG clinical agent over more than 3,000 patient records. As a researcher I built ESG-DocQA, a human-reviewed benchmark for evidence-grounded retrieval over long corporate disclosures, accepted by the <em>International Journal on Document Analysis and Recognition</em> (IJDAR).</p>
-        <p class="zh">在新加坡 Transnote，我构建了覆盖 3,000 多份患者记录的多模态 RAG 临床 Agent。作为研究者，我构建了 ESG-DocQA——一个面向长篇企业披露文件、经人工审核的证据型检索基准，已被《International Journal on Document Analysis and Recognition》(IJDAR) 接收。</p>
+        <p class="zh">在新加坡 Transnote，我搭建了覆盖 3,000 多份患者记录的多模态 RAG 临床 Agent；研究方面，我构建了面向长篇企业披露文件、经人工审核的证据型检索基准 ESG-DocQA，相关论文已被《International Journal on Document Analysis and Recognition》(IJDAR) 接收。</p>
       </div>
 
       <aside class="principles-card interactive-surface" aria-labelledby="principles-heading">
@@ -144,28 +143,28 @@
           <li>
             <span class="principle-index" aria-hidden="true">01</span>
             <div class="principle-body">
-              <strong class="en">Evidence before fluency.</strong>
-              <strong class="zh">证据先于流畅。</strong>
-              <span class="en">Answers should cite their sources, and abstain when retrieval is weak.</span>
-              <span class="zh">回答应给出处，检索弱时应拒答。</span>
+              <strong class="en">Clear communication, shared alignment.</strong>
+              <strong class="zh">沟通到位，对齐需求。</strong>
+              <span class="en">Clarify goals, constraints, and acceptance criteria upfront so engineering stays aligned with real needs.</span>
+              <span class="zh">动手前把问题、边界与验收标准谈透，确保技术方案与真实业务诉求同频。</span>
             </div>
           </li>
           <li>
             <span class="principle-index" aria-hidden="true">02</span>
             <div class="principle-body">
-              <strong class="en">Evaluation is the product.</strong>
-              <strong class="zh">评测即产品。</strong>
-              <span class="en">Separate retrieval failure from generation failure; measure before shipping.</span>
-              <span class="zh">区分检索失败与生成失败；先度量，再上线。</span>
+              <strong class="en">Full ownership, start to finish.</strong>
+              <strong class="zh">经手之事，负责到底。</strong>
+              <span class="en">See every commitment through from scoping to delivery, pushing past blockers rather than stopping halfway.</span>
+              <span class="zh">从问题定位到上线交付闭环跟进，遇到难点不回避、不半途而废。</span>
             </div>
           </li>
           <li>
             <span class="principle-index" aria-hidden="true">03</span>
             <div class="principle-body">
-              <strong class="en">Systems, not demos.</strong>
-              <strong class="zh">做系统，不做演示。</strong>
-              <span class="en">State, tool use, handoff, latency, and audit trails are first-class design concerns.</span>
-              <span class="zh">状态、工具调用、人工接管、延迟与审计轨迹都是一等设计问题。</span>
+              <strong class="en">Evidence, evaluation, and real systems.</strong>
+              <strong class="zh">证据、评测与系统优先。</strong>
+              <span class="en">Cite sources and abstain when retrieval is weak; measure retrieval and generation separately before shipping; treat state, tool use, handoff, latency, and audit trails as first-class design concerns — building systems, not demos.</span>
+              <span class="zh">回答有据可查、检索不足即拒答；先拆解评测再上线；把状态、工具调用、人工接管、延迟与审计轨迹当作一等设计问题，做可落地系统而非一次性演示。</span>
             </div>
           </li>
         </ol>
@@ -216,7 +215,7 @@
           </ul>
 
           <p class="en">I also built the evaluation harness behind those numbers — cross-model and department-specific prompt benchmarking, staged rollouts, and online A/B testing — and fine-tuned models with supervised fine-tuning, multi-turn dialogue alignment, and department-specific prompt architectures, iterated weekly against new data.</p>
-          <p class="zh">这些数字背后的评测体系也是我建的：跨模型与分科室的提示词基准、分阶段上线与在线 A/B 测试；同时以监督微调、多轮对话对齐与分科室提示架构微调模型，每周用新数据迭代。</p>
+          <p class="zh">支撑上述指标的评测体系同样由我搭建，覆盖跨模型与分科室的提示词基准评测、分阶段上线与在线 A/B 测试；同时结合监督微调、多轮对话对齐与分科室提示架构持续优化模型，并每周基于新数据迭代更新。</p>
 
           <ul class="tag-list" aria-label="Technologies">
             <li>Python</li>
@@ -234,7 +233,10 @@
       <article class="case interactive-surface">
         <div class="case-meta">
           <span class="meta-period">2026</span>
-          <span class="meta-org">NTU Pinnacle Finalist</span>
+          <span class="meta-org en">Chua Thian Poh Pinnacle Prize</span>
+          <span class="meta-org zh">蔡天宝巅峰创新竞赛</span>
+          <span class="meta-role en">6th Place</span>
+          <span class="meta-role zh">第六名</span>
         </div>
         <div class="case-body">
           <div class="case-title-row">
@@ -279,10 +281,11 @@
       <article class="case interactive-surface">
         <div class="case-meta">
           <span class="meta-period">2021–2025</span>
-          <span class="meta-org">Huafon Group · Wenzhou</span>
+          <span class="meta-org en">Huafon Group</span>
+          <span class="meta-org zh">华峰集团</span>
         </div>
         <div class="case-body">
-          <h3><span class="en">Cross-border operations, at scale</span><span class="zh">大规模跨境运营</span></h3>
+          <h3><span class="en">Import &amp; export operations</span><span class="zh">进出口专项工作</span></h3>
           <p class="en">Procurement-import customs operations for cross-border trade: HS classification, letters of credit, bills of lading and certificates of origin, supplier coordination, and demand forecasting. I applied should-cost modelling and LLM-assisted consumption analytics to inventory planning, delivering SGD 390K per year in cost savings.</p>
           <p class="zh">跨境贸易的采购进口关务运营：HS 编码归类、信用证、提单与原产地证书、供应商协调与需求预测。我将应有成本建模与 LLM 辅助的消费分析用于库存计划，每年节约成本 SGD 390K。</p>
         </div>
@@ -291,10 +294,11 @@
       <article class="case interactive-surface">
         <div class="case-meta">
           <span class="meta-period">2020–2021</span>
-          <span class="meta-org">Niulanda Machinery · Wenzhou</span>
+          <span class="meta-org en">Niulanda Machinery</span>
+          <span class="meta-org zh">纽兰达机械有限公司</span>
         </div>
         <div class="case-body">
-          <h3><span class="en">Data analytics foundations</span><span class="zh">数据分析根基</span></h3>
+          <h3><span class="en">Data analysis &amp; processing</span><span class="zh">数据分析与处理</span></h3>
           <p class="en">Relational data structures for 1,000+ cross-border trade records, 10+ automated BI dashboards and executive reporting workflows, and cohort analysis with A/B testing across 40+ client accounts — work that drove a 50%+ increase in repeat business and saved four hours of reporting work per week.</p>
           <p class="zh">为 1,000 多条跨境贸易记录建立关系型数据结构，自动化 10 多个 BI 仪表盘与高管报告流程，并对 40 多个客户账户做队列分析与 A/B 测试——推动复购增长 50% 以上，每周节省四小时报告工作。</p>
           <ul class="tag-list" aria-label="Technologies">
@@ -390,8 +394,8 @@
         <ul class="edu-list">
           <li>
             <strong class="edu-org">Nanyang Technological University</strong>
-            <span class="edu-desc en">Master of Computing in Applied AI, 2025–2026; all 12 courses complete, CGPA 3.84/5.0; formal graduation July 2027.</span>
-            <span class="edu-desc zh">应用人工智能计算硕士，2025–2026；12 门课程全部完成，CGPA 3.84/5.0；2027 年 7 月正式毕业。</span>
+            <span class="edu-desc en">Master of Computing in Applied AI, 2025–2026.</span>
+            <span class="edu-desc zh">应用人工智能计算硕士，2025–2026。</span>
           </li>
           <li>
             <strong class="edu-org">Xijing University</strong>
@@ -404,8 +408,10 @@
             <span class="edu-desc zh">ESG 投资证书，2025 年 7 月。</span>
           </li>
           <li>
-            <strong class="edu-org">CS50</strong>
-            <span class="edu-desc">CS50x · CS50P · CS50AI · CS50SQL · CS50R.</span>
+            <strong class="edu-org en">Harvard University</strong>
+            <strong class="edu-org zh">哈佛大学</strong>
+            <span class="edu-desc en">Computer Science 50x Certificate.</span>
+            <span class="edu-desc zh">计算机科学50x证书。</span>
           </li>
         </ul>
       </div>
@@ -452,36 +458,12 @@
       </div>
     </div>
   </section>
-
-  <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
-    <div class="contact-card">
-      <p class="eyebrow eyebrow-light"><span class="section-num">04</span><span>Contact</span></p>
-      <h2 id="contact-heading"><span class="en">Let’s talk about systems<br>that have to work.</span><span class="zh">聊聊那些<br>必须真正跑起来的系统。</span></h2>
-      <div class="contact-links">
-        <div class="contact-email-group">
-          <a class="contact-btn contact-btn-primary" href="mailto:jianghuajian99@gmail.com">
-            <svg class="icon-inline" viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><rect x="2" y="3.25" width="12" height="9.5" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="m2.75 4.5 5.25 4 5.25-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>jianghuajian99@gmail.com</span>
-          </a>
-          <button type="button" class="copy-btn copy-btn-dark js-only" data-copy="jianghuajian99@gmail.com" aria-label="Copy email address">
-            <span class="copy-label-default"><span class="en">Copy</span><span class="zh">复制</span></span>
-            <span class="copy-label-done" aria-hidden="true"><span class="en">Copied</span><span class="zh">已复制</span></span>
-          </button>
-        </div>
-        <a class="contact-btn contact-btn-outline" href="https://www.linkedin.com/in/huajianjiang/" target="_blank" rel="noreferrer">
-          <span>LinkedIn</span><span class="ext-arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="contact-btn contact-btn-outline" href="https://github.com/huajianv587" target="_blank" rel="noreferrer">
-          <span>GitHub</span><span class="ext-arrow" aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <span>Huajian Jiang · Singapore</span>
+    <span class="en">Huajian Jiang · Singapore</span>
+    <span class="zh">Huajian Jiang · China</span>
     <div class="footer-right">
       <span>huajian.me</span>
       <a class="back-to-top" href="#top">
